@@ -1,0 +1,91 @@
+.base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    transform 60ms ease,
+    opacity 120ms ease;
+}
+
+.base:active {
+  transform: translateY(1px);
+}
+
+.base:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.base:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--ui-accent) 35%, transparent);
+  outline-offset: 2px;
+}
+
+.sm {
+  height: 34px;
+  padding: 0 0.75rem;
+  font-size: 0.9rem;
+}
+
+.md {
+  height: 40px;
+  padding: 0 1rem;
+  font-size: 0.95rem;
+}
+
+.primary {
+  background: var(--ui-accent);
+  color: var(--ui-accent-contrast);
+}
+
+.primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ui-accent) 92%, black);
+}
+
+.secondary {
+  background: var(--ui-surface);
+  border-color: var(--ui-border);
+  color: var(--ui-fg);
+}
+
+.secondary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ui-surface) 90%, var(--ui-fg));
+}
+
+.danger {
+  background: var(--ui-danger);
+  color: white;
+}
+
+.danger:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ui-danger) 92%, black);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--ui-fg);
+  border-color: transparent;
+}
+
+.ghost:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ui-fg) 8%, transparent);
+  border-color: color-mix(in srgb, var(--ui-fg) 10%, transparent);
+}
+
+.spinner {
+  margin-left: -0.15rem;
+}
+
+.label {
+  line-height: 1;
+}
+

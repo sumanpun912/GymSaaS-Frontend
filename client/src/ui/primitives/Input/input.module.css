@@ -1,0 +1,45 @@
+.field {
+  display: grid;
+  gap: 0.35rem;
+  text-align: left;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: var(--ui-fg);
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: var(--ui-muted);
+}
+
+.error {
+  font-size: 0.85rem;
+  color: var(--ui-danger);
+}
+
+.input {
+  height: 40px;
+  padding: 0 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--ui-border);
+  background: var(--ui-surface);
+  color: var(--ui-fg);
+}
+
+.input::placeholder {
+  color: color-mix(in srgb, var(--ui-muted) 75%, transparent);
+}
+
+.input:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--ui-accent) 35%, transparent);
+  outline-offset: 2px;
+  border-color: color-mix(in srgb, var(--ui-accent) 55%, var(--ui-border));
+}
+
+.invalid {
+  border-color: color-mix(in srgb, var(--ui-danger) 70%, var(--ui-border));
+}
+

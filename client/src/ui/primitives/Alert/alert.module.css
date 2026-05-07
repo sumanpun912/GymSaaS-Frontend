@@ -1,0 +1,40 @@
+.base {
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--ui-border);
+  background: var(--ui-surface);
+  text-align: left;
+}
+
+.title {
+  font-weight: 750;
+  margin-bottom: 0.25rem;
+  color: var(--ui-fg);
+}
+
+.body {
+  color: var(--ui-fg);
+  opacity: 0.9;
+  line-height: 1.45;
+}
+
+.info {
+  border-color: color-mix(in srgb, var(--ui-accent) 35%, var(--ui-border));
+  background: color-mix(in srgb, var(--ui-accent) 10%, var(--ui-surface));
+}
+
+.success {
+  border-color: color-mix(in srgb, var(--ui-success) 40%, var(--ui-border));
+  background: color-mix(in srgb, var(--ui-success) 10%, var(--ui-surface));
+}
+
+.warning {
+  border-color: color-mix(in srgb, var(--ui-warning) 55%, var(--ui-border));
+  background: color-mix(in srgb, var(--ui-warning) 10%, var(--ui-surface));
+}
+
+.danger {
+  border-color: color-mix(in srgb, var(--ui-danger) 55%, var(--ui-border));
+  background: color-mix(in srgb, var(--ui-danger) 10%, var(--ui-surface));
+}
+
